@@ -1,0 +1,70 @@
+[?2004hroot@42b8d24e456e:/app# asciinema rec --stdin /logs/agent.cast
+[?2004l[0;32masciinema: recording asciicast to /logs/agent.cast[0m
+[0;32masciinema: press <ctrl-d> or type "exit" when you're done[0m
+[?2004hroot@42b8d24e456e:/app# clear
+[?2004l[H[J[3J[?2004hroot@42b8d24e456e:/app# bash /oracle/solution.sh; tmux wait -S done
+[?2004lUsage: /oracle/solution.sh <csv_file>
+Example: /oracle/solution.sh sample_data.csv
+
+Running analysis on all sample files:
+=====================================
+
+Analyzing sample_data.csv:
+================
+=== CSV Dataset Quality Report ===
+File: sample_data.csv
+
+Total rows: 10
+Columns: name,age,city,salary
+
+=== Duplicate Analysis ===
+Duplicate rows: 2
+Duplicate row details:
+James,25,New York,50000
+John,,Chicago,55000
+
+=== Missing Values Analysis ===
+Column 'name': 0 missing values
+Column 'age': 2 missing values
+Column 'city': 1 missing values
+Column 'salary': 1 missing values
+
+=== Summary ===
+Total rows: 10
+Duplicate rows: 2
+Data quality check completed.
+
+Analyzing clean_data.csv:
+================
+=== CSV Dataset Quality Report ===
+File: clean_data.csv
+
+Total rows: 5
+Columns: id,name,department,score
+
+=== Duplicate Analysis ===
+Duplicate rows: 0
+
+=== Missing Values Analysis ===
+Column 'id': 0 missing values
+Column 'name': 0 missing values
+Column 'department': 0 missing values
+Column 'score': 0 missing values
+
+=== Summary ===
+Total rows: 5
+Duplicate rows: 0
+Data quality check completed.
+
+Analyzing empty_data.csv:
+================
+=== CSV Dataset Quality Report ===
+File: empty_data.csv
+
+Total rows: 0
+Dataset is empty (no data rows)
+[?2004hroot@42b8d24e456e:/app# [?2004l
+exit
+[0;32masciinema: recording finished[0m
+[0;32masciinema: asciicast saved to /logs/agent.cast[0m
+[?2004hroot@42b8d24e456e:/app# 

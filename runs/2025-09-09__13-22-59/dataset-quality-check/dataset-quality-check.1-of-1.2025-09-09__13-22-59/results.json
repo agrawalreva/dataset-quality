@@ -1,0 +1,27 @@
+{
+    "id": "3b7d20df-b873-4fc7-b39b-a975d47e3105",
+    "trial_name": "dataset-quality-check.1-of-1.2025-09-09__13-22-59",
+    "task_id": "dataset-quality-check",
+    "instruction": "My task is to write a script that checks the quality of a given CSV dataset. The script should report the total number of rows, identify duplicate rows, and count how many missing values exist in each column. The goal is to provide a quick diagnostic of data cleanliness that could be useful before running any analysis.\n\nThe script should accept a CSV file as a command-line argument and analyze it. Sample CSV files are provided in the current directory (sample_data.csv, clean_data.csv, empty_data.csv) that can be used to test your script.",
+    "is_resolved": true,
+    "failure_mode": "unset",
+    "parser_results": {
+        "test_solution_script_exists": "passed",
+        "test_sample_data_exists": "passed",
+        "test_script_usage_without_args": "passed",
+        "test_script_with_nonexistent_file": "passed",
+        "test_sample_data_analysis": "passed",
+        "test_clean_data_analysis": "passed",
+        "test_empty_data_analysis": "passed",
+        "test_script_output_format": "passed"
+    },
+    "recording_path": "2025-09-09__13-22-59/dataset-quality-check/dataset-quality-check.1-of-1.2025-09-09__13-22-59/sessions/agent.cast",
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "trial_started_at": "2025-09-09T07:52:59.235521+00:00",
+    "trial_ended_at": "2025-09-09T07:53:37.372502+00:00",
+    "agent_started_at": "2025-09-09T07:53:04.873267+00:00",
+    "agent_ended_at": "2025-09-09T07:53:05.002463+00:00",
+    "test_started_at": "2025-09-09T07:53:08.291685+00:00",
+    "test_ended_at": "2025-09-09T07:53:26.130731+00:00"
+}

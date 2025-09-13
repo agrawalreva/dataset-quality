@@ -1,0 +1,62 @@
+root@42b8d24e456e:/app# bash /oracle/solution.sh; tmux wait -S done
+Usage: /oracle/solution.sh <csv_file>
+Example: /oracle/solution.sh sample_data.csv
+
+Running analysis on all sample files:
+=====================================
+
+Analyzing sample_data.csv:
+================
+=== CSV Dataset Quality Report ===
+File: sample_data.csv
+
+Total rows: 10
+Columns: name,age,city,salary
+
+=== Duplicate Analysis ===
+Duplicate rows: 2
+Duplicate row details:
+James,25,New York,50000
+John,,Chicago,55000
+
+=== Missing Values Analysis ===
+Column 'name': 0 missing values
+Column 'age': 2 missing values
+Column 'city': 1 missing values
+Column 'salary': 1 missing values
+
+=== Summary ===
+Total rows: 10
+Duplicate rows: 2
+Data quality check completed.
+
+Analyzing clean_data.csv:
+================
+=== CSV Dataset Quality Report ===
+File: clean_data.csv
+
+Total rows: 5
+Columns: id,name,department,score
+
+=== Duplicate Analysis ===
+Duplicate rows: 0
+
+=== Missing Values Analysis ===
+Column 'id': 0 missing values
+Column 'name': 0 missing values
+Column 'department': 0 missing values
+Column 'score': 0 missing values
+
+=== Summary ===
+Total rows: 5
+Duplicate rows: 0
+Data quality check completed.
+
+Analyzing empty_data.csv:
+================
+=== CSV Dataset Quality Report ===
+File: empty_data.csv
+
+Total rows: 0
+Dataset is empty (no data rows)
+root@42b8d24e456e:/app#

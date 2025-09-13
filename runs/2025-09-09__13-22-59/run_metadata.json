@@ -1,0 +1,30 @@
+{
+    "run_id": "2025-09-09__13-22-59",
+    "uuid": "d8a63943-e4b0-4b60-a80e-eeec566ae2d3",
+    "dataset_path": "/Users/revaagrawal/Desktop/terminal-bench/tasks",
+    "dataset_name": null,
+    "dataset_version": null,
+    "output_path": "/Users/revaagrawal/Desktop/terminal-bench/runs",
+    "agent_name": "oracle",
+    "no_rebuild": false,
+    "cleanup": true,
+    "log_level": 20,
+    "task_ids": [
+        "dataset-quality-check"
+    ],
+    "exclude_task_ids": null,
+    "n_tasks": null,
+    "n_concurrent_trials": 4,
+    "n_attempts": 1,
+    "dataset_size": 1,
+    "accuracy": 1.0,
+    "model_name": "Oracle",
+    "start_time": "2025-09-09T07:52:59.231399+00:00",
+    "end_time": "2025-09-09T07:53:37.375266+00:00",
+    "commit_hash": "8ca606c3bc0b4dc3249a10aab4fae7b659d1c002",
+    "username": "Reva Agrawal",
+    "s3_bucket": null,
+    "agent_kwargs": null,
+    "pass_at_k": {},
+    "resumed_at": null
+}
